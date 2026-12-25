@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="artifact-type" content="narrative">
+<meta name="design-style" content="maison">
+<title>教室のレンズ｜2027年度 校内研究デザイン特設サイト｜安城市立安城南部小学校</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Jost:ital,wght@0,300;0,400;0,500;1,400&family=Noto+Sans+JP:wght@300;400;500&family=Shippori+Mincho:wght@400;500&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@1.43.0/dist/umd/lucide.min.js"></script>
+<style>
+:root {
+  color-scheme: dark;
+  --background: #15110e;
+  --surface-container-low: #1f1915;
+  --surface-container: #2a231d;
+  --surface-container-high: #352c25;
+  --on-surface: #f1ebe1;
+  --on-surface-variant: #b3a693;
+  --outline: #665943;
+  --outline-variant: #544937;
+  --primary: #f1ebe1;
+  --on-primary: #15110e;
+  --primary-container: #2e271d;
+  --on-primary-container: #f1ebe1;
+  --secondary: #9a8a77;
+  --tertiary: #c9b083;
+  --error: #e08a7e;
+  --on-error: #15110e;
+  --data-1: #c9b083;
+  --data-2: #f1ebe1;
+  --data-3: #b98676;
+  --data-4: #7f97a0;
+  --data-context: #6e6256;
+  --font-headline: 'Shippori Mincho', 'Italiana', serif;
+  --font-display-latin: 'Italiana', serif;
+  --font-body: 'Noto Sans JP', 'Jost', sans-serif;
+  --font-label: 'Noto Sans JP', 'Jost', sans-serif;
+  --rounded: 0;
+  --hairline: 1px solid var(--outline);
+  --hairline-soft: 1px solid var(--outline-variant);
+  --tracking-mast: 0.32em;
+  --tracking-label: 0.18em;
+  --tracking-button: 0.16em;
+  --display-size: clamp(2.5rem, 1.5rem + 4.2vw, 4.75rem);
+  --headline-size: clamp(1.75rem, 1.25rem + 2vw, 2.5rem);
+  --subhead-size: clamp(1.1875rem, 1.05rem + 0.55vw, 1.45rem);
+  --body-size: clamp(1rem, 0.96rem + 0.22vw, 1.125rem);
+  --label-size: 0.75rem;
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2.5rem;
+  --space-2xl: 4rem;
+  --space-3xl: 6rem;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-short: 220ms;
+  --dur-long: 420ms;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { overflow-x: clip; margin: 0; padding: 0; scroll-behavior: smooth; }
+body {
+  overflow-x: clip; margin: 0; padding: 0;
+  background-color: var(--background); color: var(--on-surface);
+  font-family: var(--font-body); font-weight: 400; font-size: var(--body-size);
+  line-height: 1.75; letter-spacing: 0.02em; -webkit-font-smoothing: antialiased;
+}
+header { position: static !important; }
+button, input, select, textarea { font-family: inherit; }
+:focus-visible { outline: 2px solid var(--tertiary); outline-offset: 2px; }
+.page-shell { max-width: 1120px; margin: 0 auto; padding: 0 var(--space-lg); }
+.page-shell * { min-width: 0; }
+.site-nav { border-bottom: var(--hairline-soft); padding: var(--space-md) var(--space-lg); max-width: 1120px; margin: 0 auto; }
+.nav-list { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: var(--space-sm) var(--space-xl); list-style: none; margin: 0; padding: 0; }
+.nav-link { display: inline-flex; align-items: center; min-height: 44px; padding: var(--space-xs); color: var(--secondary); text-decoration: none; font-family: var(--font-label); font-size: var(--label-size); letter-spacing: var(--tracking-label); border-bottom: 1px solid transparent; transition: color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out); }
+.nav-link:hover, .nav-link.is-active { color: var(--on-surface); border-bottom-color: var(--tertiary); }
+.cinema-section { padding: var(--space-3xl) 0; border-bottom: var(--hairline-soft); }
+.cinema-section:last-of-type { border-bottom: none; }
+.section-header { text-align: center; margin-bottom: var(--space-2xl); }
+.mast-kicker { font-family: var(--font-label); font-size: var(--label-size); letter-spacing: var(--tracking-mast); text-transform: uppercase; color: var(--tertiary); padding-bottom: var(--space-sm); border-bottom: var(--hairline); margin: 0 auto var(--space-lg); display: block; width: 100%; text-align: center; }
+.section-title { font-family: var(--font-headline); font-weight: 400; font-size: var(--headline-size); line-height: 1.18; letter-spacing: 0.04em; color: var(--on-surface); margin: 0; }
+.section-subline { margin: var(--space-md) auto 0; font-family: var(--font-label); font-size: var(--label-size); letter-spacing: var(--tracking-label); text-transform: uppercase; color: var(--tertiary); }
+.hero-header { padding: var(--space-3xl) 0 var(--space-2xl); border-bottom: var(--hairline-soft); text-align: center; }
+.hero-question { font-family: var(--font-headline); font-size: clamp(1.1rem, 1rem + 0.5vw, 1.35rem); color: var(--on-surface-variant); letter-spacing: 0.12em; margin: var(--space-lg) 0 0; }
+.hero-title { font-family: var(--font-headline); font-weight: 400; font-size: var(--display-size); line-height: 1.08; letter-spacing: 0.08em; color: var(--on-surface); margin: var(--space-sm) 0 0; }
+.hero-theme { margin: var(--space-lg) auto 0; font-family: var(--font-headline); font-size: var(--subhead-size); font-weight: 400; color: var(--tertiary); letter-spacing: 0.05em; }
+.hero-subline { margin: var(--space-sm) auto 0; font-family: var(--font-label); font-size: var(--label-size); letter-spacing: var(--tracking-label); text-transform: uppercase; color: var(--secondary); }
+.hero-lede { max-width: 52ch; margin: var(--space-xl) auto 0; font-weight: 300; font-size: clamp(1.0625rem, 1rem + 0.35vw, 1.25rem); line-height: 1.85; color: var(--on-surface-variant); }
+.hero-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-md); margin-top: var(--space-xl); }
+.btn-primary, .btn-secondary { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-sm); min-height: 46px; padding: var(--space-sm) var(--space-lg); font-family: var(--font-label); font-size: var(--label-size); letter-spacing: var(--tracking-button); border-radius: var(--rounded); text-decoration: none; cursor: pointer; transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out); }
+.btn-primary { background-color: var(--primary); color: var(--on-primary); border: 1px solid var(--primary); }
+.btn-primary:hover { background-color: var(--tertiary); border-color: var(--tertiary); color: var(--on-primary); }
+.btn-secondary { background-color: transparent; color: var(--tertiary); border: var(--hairline); }
+.btn-secondary:hover { background-color: var(--primary-container); color: var(--on-surface); border-color: var(--tertiary); }
+.figures-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-xl); margin-top: var(--space-2xl); }
+.figure-item { border-top: var(--hairline); padding-top: var(--space-md); text-align: center; }
+.figure-label { font-family: var(--font-label); font-size: var(--label-size); letter-spacing: var(--tracking-label); color: var(--secondary); margin: 0 0 var(--space-xs); }
+.figure-value { font-family: var(--font-headline); font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.125rem); font-weight: 400; color: var(--on-surface); line-height: 1.25; margin: 0; }
+.figure-caption { font-weight: 300; font-size: 0.9rem; color: var(--tertiary); margin: var(--space-xs) 0 0; }
+.trailer-stage, .script-panel, .timeline-panel, .guide-card { background-color: var(--surface-container-low); border: var(--hairline); padding: var(--space-xl); }
+.trailer-topbar, .script-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-md); padding-bottom: var(--space-md); border-bottom: var(--hairline-soft); }
+.trailer-timecode { font-family: var(--font-label); font-size: var(--label-size); letter-spacing: var(--tracking-label); color: var(--tertiary); font-variant-numeric: tabular-nums; }
+.trailer-controls { display: flex; align-items: center; gap: var(--space-sm); }
+.control-btn { display: inline-flex; align-items: center; gap: var(--space-xs); min-height: 44px; padding: var(--space-xs) var(--space-md); background: transparent; color: var(--on-surface); border: var(--hairline); font-size: var(--label-size); letter-spacing: var(--tracking-label); cursor: pointer; }
+.control-btn:hover { background-color: var(--primary-container); color: var(--tertiary); }
+.trailer-viewport { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: var(--space-xl); align-items: center; padding: var(--space-xl) 0; min-height: 300px; }
+.trailer-visual-frame { border: var(--hairline-soft); background-color: var(--background); aspect-ratio: 16 / 10; display: flex; align-items: center; justify-content: center; padding: var(--space-md); }
+.trailer-visual-frame svg { width: 100%; height: 100%; max-height: 220px; }
+.trailer-scene-tag, .statement-kicker, .wheel-detail-kicker, .goal-kicker, .cast-role, .dialogue-speaker, .script-note-label, .matrix-key, .cycle-smallstep-label, .timeline-detail-month, .guide-kicker, .guide-step-label { font-family: var(--font-label); font-size: var(--label-size); letter-spacing: var(--tracking-label); color: var(--tertiary); margin: 0 0 var(--space-xs); }
+.trailer-scene-title { font-family: var(--font-headline); font-size: clamp(1.375rem, 1.1rem + 1vw, 1.875rem); font-weight: 400; line-height: 1.35; color: var(--on-surface); margin: 0 0 var(--space-md); }
+.trailer-scene-text { color: var(--on-surface-variant); font-weight: 300; margin: 0 0 var(--space-md); max-width: 58ch; }
+.trailer-quote { border-left: 2px solid var(--tertiary); padding-left: var(--space-md); color: var(--on-surface); font-family: var(--font-headline); font-size: 1.0625rem; margin: 0; }
+.trailer-progress-track { width: 100%; height: 2px; background-color: var(--outline-variant); margin-bottom: var(--space-md); overflow: hidden; }
+.trailer-progress-fill { height: 100%; width: 20%; background-color: var(--tertiary); transition: width var(--dur-long) var(--ease-out); }
+.scene-tabs { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--space-sm); }
+.scene-tab, .wheel-btn, .script-tab, .cycle-step-btn, .timeline-btn, .role-btn { background: transparent; border: var(--hairline-soft); color: var(--secondary); cursor: pointer; transition: background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out); }
+.scene-tab { min-height: 48px; padding: var(--space-sm); text-align: left; display: flex; flex-direction: column; justify-content: center; gap: var(--space-xs); }
+.scene-tab:hover, .wheel-btn:hover, .script-tab:hover, .cycle-step-btn:hover, .timeline-btn:hover, .role-btn:hover { background-color: var(--primary-container); color: var(--on-surface); }
+.scene-tab.is-active, .wheel-btn.is-active, .cycle-step-btn.is-active, .timeline-btn.is-active { background-color: var(--primary-container); border-color: var(--tertiary); color: var(--on-surface); }
+.script-tab.is-active, .role-btn.is-active { background-color: var(--primary); color: var(--on-primary); border-color: var(--primary); }
+.scene-tab-num, .cycle-step-num { font-size: 0.7rem; letter-spacing: var(--tracking-label); color: var(--tertiary); }
+.scene-tab-name { font-size: 0.875rem; }
+.statement-column { max-width: 64ch; margin: 0 auto; }
+.statement-block { padding: var(--space-xl) 0; border-top: var(--hairline-soft); }
+.statement-block:first-child { border-top: none; padding-top: 0; }
+.statement-heading, .wheel-detail-title, .cycle-detail-title, .guide-title { font-family: var(--font-headline); font-weight: 400; color: var(--on-surface); margin: 0 0 var(--space-md); line-height: 1.4; }
+.statement-heading, .wheel-detail-title { font-size: var(--subhead-size); }
+.statement-prose { margin: 0 0 var(--space-md); color: var(--on-surface-variant); }
+.statement-emphasis { color: var(--on-surface); font-weight: 500; }
+.pull-quote { margin: var(--space-xl) 0; padding: var(--space-lg) 0; border-top: var(--hairline); border-bottom: var(--hairline); text-align: center; font-family: var(--font-headline); font-size: clamp(1.25rem, 1.05rem + 0.8vw, 1.625rem); line-height: 1.6; color: var(--on-surface); }
+.wheel-explorer { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: var(--space-2xl); align-items: start; }
+.wheel-canvas-panel { background-color: var(--surface-container-low); border: var(--hairline); padding: var(--space-lg); }
+.wheel-svg-wrap { width: 100%; min-height: 290px; display: flex; align-items: center; justify-content: center; }
+.wheel-svg-wrap svg { width: 100%; height: auto; max-height: 320px; }
+.wheel-node-group { cursor: pointer; }
+.wheel-selector-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-sm); margin-top: var(--space-md); }
+.wheel-btn { min-height: 46px; padding: var(--space-sm); font-size: 0.85rem; }
+.wheel-detail-panel { border-top: var(--hairline); padding-top: var(--space-lg); }
+.wheel-detail-desc, .goal-text, .cast-voice, .script-note-text, .matrix-body, .cycle-detail-text, .indicator-body, .timeline-detail-desc, .guide-text { color: var(--on-surface-variant); font-size: 0.95rem; margin: 0; }
+.wheel-detail-list { list-style: none; margin: var(--space-lg) 0 0; padding: 0; border-top: var(--hairline-soft); }
+.wheel-detail-list li { padding: var(--space-sm) 0; border-bottom: var(--hairline-soft); color: var(--on-surface); font-size: 0.95rem; }
+.wheel-detail-list span { color: var(--tertiary); font-size: var(--label-size); letter-spacing: var(--tracking-label); display: block; margin-bottom: var(--space-xs); }
+.goals-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-2xl); margin-top: var(--space-2xl); padding-top: var(--space-2xl); border-top: var(--hairline); }
+.goal-col, .cast-card, .matrix-cell, .indicator-card { border-top: var(--hairline); padding-top: var(--space-md); }
+.goal-title, .matrix-title, .indicator-title { font-family: var(--font-headline); font-size: 1.25rem; font-weight: 400; color: var(--on-surface); margin: 0 0 var(--space-sm); }
+.cast-grid, .matrix-5w1h { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-xl); margin-bottom: var(--space-2xl); }
+.cast-card-head { display: grid; grid-template-columns: 56px 1fr; gap: var(--space-md); align-items: center; margin-bottom: var(--space-md); }
+.cast-emblem { width: 56px; height: 56px; border: var(--hairline-soft); display: flex; align-items: center; justify-content: center; }
+.cast-name { font-family: var(--font-headline); font-size: 1.25rem; font-weight: 400; color: var(--on-surface); margin: 0; }
+.script-tabs { display: flex; flex-wrap: wrap; gap: var(--space-sm); }
+.script-tab { min-height: 44px; padding: var(--space-xs) var(--space-md); font-size: var(--label-size); letter-spacing: var(--tracking-label); }
+.script-body { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: var(--space-xl); padding-top: var(--space-xl); }
+.dialogue-lines { display: grid; gap: var(--space-md); }
+.dialogue-line { border-left: 1px solid var(--outline); padding-left: var(--space-md); }
+.dialogue-text { color: var(--on-surface); font-family: var(--font-headline); font-size: 1.125rem; margin: 0; line-height: 1.65; }
+.script-note { border-top: var(--hairline); padding-top: var(--space-md); }
+.cycle-box { border-top: var(--hairline); padding-top: var(--space-xl); }
+.cycle-steps-nav { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-sm); margin-bottom: var(--space-xl); }
+.cycle-step-btn { min-height: 56px; padding: var(--space-sm) var(--space-md); text-align: left; display: flex; flex-direction: column; gap: var(--space-xs); }
+.cycle-step-label { font-family: var(--font-headline); font-size: 1.0625rem; }
+.cycle-detail-grid { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: var(--space-xl); background-color: var(--surface-container-low); border: var(--hairline); padding: var(--space-xl); }
+.cycle-smallstep { border-left: 1px solid var(--tertiary); padding-left: var(--space-lg); }
+.cycle-smallstep-text { color: var(--on-surface); font-size: 0.95rem; margin: 0; }
+.indicators-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-xl); margin-bottom: var(--space-2xl); }
+.indicator-head { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-md); margin-bottom: var(--space-sm); }
+.indicator-num { font-size: var(--label-size); letter-spacing: var(--tracking-label); color: var(--tertiary); }
+.indicator-tool { font-size: var(--label-size); color: var(--secondary); }
+.timeline-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: var(--space-md); margin-bottom: var(--space-lg); }
+.timeline-title { font-family: var(--font-headline); font-size: 1.375rem; font-weight: 400; color: var(--on-surface); margin: 0; }
+.timeline-legend { display: flex; flex-wrap: wrap; gap: var(--space-md); font-size: var(--label-size); color: var(--on-surface-variant); }
+.legend-item { display: inline-flex; align-items: center; gap: var(--space-xs); }
+.legend-mark-dialogue { width: 10px; height: 10px; background-color: var(--data-1); display: inline-block; }
+.legend-mark-survey { width: 10px; height: 10px; border: 1px solid var(--data-4); display: inline-block; }
+.timeline-svg-wrap { width: 100%; min-height: 170px; margin-bottom: var(--space-md); overflow-x: auto; }
+.timeline-svg-wrap svg { width: 100%; min-width: 620px; height: auto; display: block; }
+.timeline-buttons { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: var(--space-sm); margin-bottom: var(--space-lg); }
+.timeline-btn { min-height: 46px; padding: var(--space-xs) var(--space-sm); font-size: 0.8125rem; }
+.timeline-detail { border-top: var(--hairline-soft); padding-top: var(--space-md); display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: var(--space-lg); }
+.timeline-detail-heading { font-family: var(--font-headline); font-size: 1.1875rem; color: var(--on-surface); margin: 0 0 var(--space-sm); }
+.timeline-detail-check { border-left: 1px solid var(--outline-variant); padding-left: var(--space-lg); }
+.timeline-detail-check-label { font-size: var(--label-size); letter-spacing: var(--tracking-label); color: var(--data-4); margin: 0 0 var(--space-xs); }
+.timeline-detail-check-text { color: var(--on-surface); font-size: 0.9rem; margin: 0; }
+.guide-roles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-sm); margin-bottom: var(--space-xl); }
+.role-btn { min-height: 52px; padding: var(--space-sm) var(--space-md); font-size: 0.9rem; border: var(--hairline); }
+.guide-card { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: var(--space-xl); }
+.guide-title { font-size: 1.5rem; }
+.guide-promise { border-top: var(--hairline-soft); padding-top: var(--space-md); margin-top: var(--space-md); color: var(--on-surface); font-size: 0.95rem; }
+.guide-checklist { border-left: 1px solid var(--outline); padding-left: var(--space-xl); display: flex; flex-direction: column; justify-content: center; gap: var(--space-md); }
+.guide-step-item { border-bottom: var(--hairline-soft); padding-bottom: var(--space-sm); }
+.guide-step-item:last-child { border-bottom: none; padding-bottom: 0; }
+.guide-step-val { color: var(--on-surface); font-size: 0.95rem; }
+.site-footer { padding: var(--space-2xl) 0 var(--space-3xl); border-top: var(--hairline); text-align: center; }
+.footer-title { font-family: var(--font-headline); font-size: 1.375rem; font-weight: 400; color: var(--on-surface); margin: 0 0 var(--space-sm); }
+.footer-meta { font-size: var(--label-size); letter-spacing: var(--tracking-label); color: var(--secondary); margin: 0 0 var(--space-md); }
+.footer-note { font-size: 0.85rem; color: var(--on-surface-variant); max-width: 54ch; margin: 0 auto; }
+.reveal { opacity: 0; transform: translateY(14px); transition: opacity var(--dur-long) var(--ease-out), transform var(--dur-long) var(--ease-out); }
+.reveal.is-visible { opacity: 1; transform: translateY(0); }
+@media (max-width: 860px) {
+  .figures-grid, .cast-grid, .matrix-5w1h { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .trailer-viewport, .wheel-explorer, .script-body, .cycle-detail-grid, .timeline-detail, .guide-card { grid-template-columns: minmax(0, 1fr); }
+  .cycle-smallstep, .timeline-detail-check, .guide-checklist { border-left: none; border-top: var(--hairline-soft); padding-left: 0; padding-top: var(--space-md); }
+}
+@media (max-width: 640px) {
+  .page-shell { padding: 0 var(--space-md); }
+  .cinema-section { padding: var(--space-2xl) 0; }
+  .figures-grid, .cast-grid, .matrix-5w1h, .goals-grid, .indicators-grid { grid-template-columns: minmax(0, 1fr); }
+  .scene-tabs, .cycle-steps-nav, .timeline-buttons, .guide-roles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .wheel-selector-row { grid-template-columns: minmax(0, 1fr); }
+  .trailer-stage, .script-panel, .timeline-panel, .guide-card { padding: var(--space-md); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+</style>
+</head>
+<body>
+
+<nav class="site-nav" aria-label="ページ内ナビゲーション">
+  <ul class="nav-list">
+    <li><a class="nav-link" href="#trailer">特報</a></li>
+    <li><a class="nav-link" href="#synopsis">企画の背景</a></li>
+    <li><a class="nav-link" href="#structure">両輪の構造</a></li>
+    <li><a class="nav-link" href="#voices">職員室の対話</a></li>
+    <li><a class="nav-link" href="#design">制作設計 5W1H</a></li>
+    <li><a class="nav-link" href="#indicators">4つの記録指標</a></li>
+    <li><a class="nav-link" href="#guide">参画ガイド</a></li>
+  </ul>
+</nav>
+
+<main class="page-shell">
+  <header class="hero-header">
+    <span class="mast-kicker">安城市立安城南部小学校 · 2027年度 研究推進だより 第1号 特設サイト</span>
+    <p class="hero-question">「この子が、あなたにはどう見えますか。」</p>
+    <h1 class="hero-title">教室のレンズ</h1>
+    <p class="hero-theme">主題：自分のよさを伸ばすとともに、互いに認め合う南小っ子の育成</p>
+    <p class="hero-subline">DUAL-WHEEL PRACTICE · CLASSROOM MANAGEMENT &amp; LESSON STUDY</p>
+    <p class="hero-lede">
+      「授業研究は、学級経営と切り離して考えることはできない。」<br>
+      特別な指導案を競うのではなく、子どもの具体的な姿を持ち寄る年5回以上の対話から始まる、2027年度1年間の記録。
+    </p>
+    <div class="hero-actions">
+      <button type="button" class="btn-primary" onclick="jumpToTrailer()">
+        <i data-lucide="play" aria-hidden="true"></i>
+        特報プレビューを観る
+      </button>
+      <a class="btn-secondary" href="#synopsis">企画の背景を読む</a>
+    </div>
+    <div class="figures-grid">
+      <div class="figure-item">
+        <p class="figure-label">主題の設計</p>
+        <p class="figure-value">教育目標と同一</p>
+        <p class="figure-caption">ダブルスタンダードをなくし、目指す姿をひとつに</p>
+      </div>
+      <div class="figure-item">
+        <p class="figure-label">対話の機会</p>
+        <p class="figure-value">年間 5回以上</p>
+        <p class="figure-caption">子どもの具体的な姿を持ち寄る検討の場</p>
+      </div>
+      <div class="figure-item">
+        <p class="figure-label">研究の枠組み</p>
+        <p class="figure-value">学級 × 授業</p>
+        <p class="figure-caption">個々の力量に委ねず、両輪で支え合う教師集団へ</p>
+      </div>
+    </div>
+  </header>
+
+  <section id="trailer" class="cinema-section reveal" aria-labelledby="trailer-heading">
+    <div class="section-header">
+      <span class="mast-kicker">PROLOGUE · TEASER PREVIEW</span>
+      <h2 id="trailer-heading" class="section-title">特報：この一年で起きること</h2>
+      <p class="section-subline">FIVE SCENES FROM THE STAFFROOM AND CLASSROOM</p>
+    </div>
+    <div class="trailer-stage">
+      <div class="trailer-topbar">
+        <span id="trailer-timecode" class="trailer-timecode">SCENE 01 / 05 · 00:00</span>
+        <div class="trailer-controls">
+          <button type="button" id="trailer-play-btn" class="control-btn" onclick="toggleTrailerPlay()">
+            <i data-lucide="play" aria-hidden="true"></i>
+            <span id="trailer-play-label">自動再生</span>
+          </button>
+          <button type="button" class="control-btn" onclick="stepTrailerScene(1)">
+            <span>次の場面</span>
+            <i data-lucide="chevron-right" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+      <div class="trailer-viewport">
+        <div class="trailer-visual-frame" id="trailer-visual" aria-hidden="true"></div>
+        <div class="trailer-copy">
+          <p id="trailer-scene-tag" class="trailer-scene-tag">SCENE 01 · 問い</p>
+          <h3 id="trailer-scene-title" class="trailer-scene-title">今年の研究テーマに、新しいスローガンはない。</h3>
+          <p id="trailer-scene-text" class="trailer-scene-text">
+            研究主題は、あえて学校の教育目標『自分のよさを伸ばすとともに、互いに認め合う南小っ子の育成』と同じにした。目指す方向がひとつであるほど、日々の実践は迷わずに済むからだ。
+          </p>
+          <blockquote id="trailer-quote" class="trailer-quote">
+            「目標がひとつだから、今日からの授業も学級づくりも、同じ方向を向いていける。」
+          </blockquote>
+        </div>
+      </div>
+      <div class="trailer-progress-track" aria-hidden="true"><div id="trailer-progress-fill" class="trailer-progress-fill"></div></div>
+      <div class="scene-tabs" role="tablist" aria-label="特報シーン選択">
+        <button type="button" class="scene-tab is-active" onclick="selectTrailerScene(0)" role="tab" aria-selected="true"><span class="scene-tab-num">01</span><span class="scene-tab-name">問い</span></button>
+        <button type="button" class="scene-tab" onclick="selectTrailerScene(1)" role="tab" aria-selected="false"><span class="scene-tab-num">02</span><span class="scene-tab-name">本音</span></button>
+        <button type="button" class="scene-tab" onclick="selectTrailerScene(2)" role="tab" aria-selected="false"><span class="scene-tab-num">03</span><span class="scene-tab-name">両輪</span></button>
+        <button type="button" class="scene-tab" onclick="selectTrailerScene(3)" role="tab" aria-selected="false"><span class="scene-tab-num">04</span><span class="scene-tab-name">検討の場</span></button>
+        <button type="button" class="scene-tab" onclick="selectTrailerScene(4)" role="tab" aria-selected="false"><span class="scene-tab-num">05</span><span class="scene-tab-name">変容</span></button>
+      </div>
+    </div>
+  </section>
+
+  <section id="synopsis" class="cinema-section reveal" aria-labelledby="synopsis-heading">
+    <div class="section-header">
+      <span class="mast-kicker">DIRECTOR'S STATEMENT · BACKGROUND</span>
+      <h2 id="synopsis-heading" class="section-title">企画の背景：なぜ「両輪」なのか</h2>
+      <p class="section-subline">WHY WE CONNECT LESSON STUDY WITH CLASSROOM LIFE</p>
+    </div>
+    <div class="statement-column">
+      <article class="statement-block">
+        <p class="statement-kicker">CHAPTER 01 · 現状への眼差し</p>
+        <h3 class="statement-heading">積み重ねてきた願いを、いま再び共有する</h3>
+        <p class="statement-prose">本校ではこれまで、「学びの共同体」の考えを取り入れ、子どもたちが互いに聴き合い、学び合う授業づくりを大切に進めてきた。しかし近年、教職員の構成が変化していくなかで、これまでの研究に込められていた願いが学校全体に十分共有されにくくなっている実感がある。</p>
+        <p class="statement-prose">また、日々の学校生活に目を向けると、落ち着かない様子が見られる学級もある。どれほど優れた授業の技法を学んでも、子どもたちが安心して自分を出し、仲間と関わり合える土台が揺らいでいては、学びは深まらない。</p>
+      </article>
+      <div class="pull-quote">「授業研究は、学級経営と切り離して考えることはできない。」</div>
+      <article class="statement-block">
+        <p class="statement-kicker">CHAPTER 02 · 個人の力量から、組織の対話へ</p>
+        <h3 class="statement-heading">学級を見取るレンズを、同僚とともに磨く</h3>
+        <p class="statement-prose">目指したいのは、子どもたちが安心して自分を出し、自分や仲間のよさを生かしながら、自分たちの学びや生活をよりよくしていける学校だ。そのためには、学級経営を個々の教師の経験や力量だけに委ねるのではなく、子どもの姿をもとに教師同士が学び合う機会を充実させる必要がある。</p>
+        <p class="statement-prose">同僚との対話を通して、教師が<span class="statement-emphasis">「自分自身の学級の見方や捉え方」を自覚し、新たな視点を獲得すること</span>。その「見取るレンズ」を磨き合うことこそが、子どもの実態に応じた学級経営と授業実践の充実へとつながっていく。</p>
+      </article>
+      <article class="statement-block">
+        <p class="statement-kicker">CHAPTER 03 · 主題の一本化</p>
+        <h3 class="statement-heading">あえて学校の教育目標と同じ主題に据える</h3>
+        <p class="statement-prose">2027年度の研究主題は『自分のよさを伸ばすとともに、互いに認め合う南小っ子の育成』。あえて学校の教育目標と同一にしたのには明確な理由がある。教育目標と校内研究の主題が別々に存在すると、現場にダブルスタンダードが生まれてしまうからだ。目指しているものが同じである方が誰にとってもわかりやすく、その上で研究としての具体的な手立てを明確にし、実践を通して丁寧に検証していく。</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="structure" class="cinema-section reveal" aria-labelledby="structure-heading">
+    <div class="section-header">
+      <span class="mast-kicker">ANATOMY OF PRACTICE · THE DUAL WHEEL</span>
+      <h2 id="structure-heading" class="section-title">両輪の構造と、目指す2つのゴール</h2>
+      <p class="section-subline">INTERACTIVE CONCEPT DIAGRAM</p>
+    </div>
+    <div class="wheel-explorer">
+      <div class="wheel-canvas-panel">
+        <div class="wheel-svg-wrap">
+          <svg viewBox="0 0 560 300" role="img" aria-label="学級経営と授業研究の両輪モデル図">
+            <line x1="60" y1="255" x2="500" y2="255" stroke="var(--outline-variant)" stroke-width="1"/>
+            <line x1="165" y1="145" x2="395" y2="145" stroke="var(--tertiary)" stroke-width="1.5" stroke-dasharray="4 4"/>
+            <g class="wheel-node-group" onclick="selectWheelNode('class')">
+              <circle id="svg-ring-class" cx="155" cy="145" r="88" fill="var(--surface-container)" stroke="var(--tertiary)" stroke-width="2"/>
+              <circle cx="155" cy="145" r="68" fill="none" stroke="var(--outline-variant)" stroke-width="1"/>
+              <text x="155" y="132" text-anchor="middle" fill="var(--tertiary)" font-size="11" letter-spacing="2">WHEEL I</text>
+              <text x="155" y="158" text-anchor="middle" fill="var(--on-surface)" font-size="18" font-family="Shippori Mincho, serif">学級経営</text>
+              <text x="155" y="182" text-anchor="middle" fill="var(--on-surface-variant)" font-size="11">安心と日常の生活</text>
+            </g>
+            <g class="wheel-node-group" onclick="selectWheelNode('lesson')">
+              <circle id="svg-ring-lesson" cx="405" cy="145" r="88" fill="var(--background)" stroke="var(--outline)" stroke-width="1.5"/>
+              <circle cx="405" cy="145" r="68" fill="none" stroke="var(--outline-variant)" stroke-width="1"/>
+              <text x="405" y="132" text-anchor="middle" fill="var(--secondary)" font-size="11" letter-spacing="2">WHEEL II</text>
+              <text x="405" y="158" text-anchor="middle" fill="var(--on-surface)" font-size="18" font-family="Shippori Mincho, serif">授業研究</text>
+              <text x="405" y="182" text-anchor="middle" fill="var(--on-surface-variant)" font-size="11">聴き合い・学び合い</text>
+            </g>
+            <g class="wheel-node-group" onclick="selectWheelNode('lens')">
+              <rect id="svg-node-lens" x="220" y="106" width="120" height="78" fill="var(--primary-container)" stroke="var(--outline)" stroke-width="1.5"/>
+              <text x="280" y="132" text-anchor="middle" fill="var(--tertiary)" font-size="10" letter-spacing="2">CORE LENS</text>
+              <text x="280" y="154" text-anchor="middle" fill="var(--on-surface)" font-size="15" font-family="Shippori Mincho, serif">教師の対話</text>
+              <text x="280" y="172" text-anchor="middle" fill="var(--on-surface-variant)" font-size="10">子どもの姿を手掛かりに</text>
+            </g>
+            <text x="280" y="276" text-anchor="middle" fill="var(--secondary)" font-size="11" letter-spacing="2">自分のよさを伸ばすとともに、互いに認め合う南小っ子の育成</text>
+          </svg>
+        </div>
+        <div class="wheel-selector-row" role="tablist" aria-label="構造の要素選択">
+          <button type="button" id="wheel-btn-class" class="wheel-btn is-active" onclick="selectWheelNode('class')">左輪：学級経営</button>
+          <button type="button" id="wheel-btn-lens" class="wheel-btn" onclick="selectWheelNode('lens')">中軸：見取りの対話</button>
+          <button type="button" id="wheel-btn-lesson" class="wheel-btn" onclick="selectWheelNode('lesson')">右輪：授業研究</button>
+        </div>
+      </div>
+      <div class="wheel-detail-panel">
+        <p id="wheel-detail-kicker" class="wheel-detail-kicker">WHEEL I · CLASSROOM FOUNDATION</p>
+        <h3 id="wheel-detail-title" class="wheel-detail-title">学級経営：安心して自分を出し合える土台</h3>
+        <p id="wheel-detail-desc" class="wheel-detail-desc">授業だけを切り離すのではなく、日常の落ち着きや仲間同士の安心感に目を向ける。子どもが「ここなら自分の考えを出しても大丈夫」と感じられることが、すべての学びの出発点になる。</p>
+        <ul id="wheel-detail-list" class="wheel-detail-list">
+          <li><span>着目する子どもの姿</span>日常の学校生活における表情、つぶやき、仲間との関わり方</li>
+          <li><span>教師の関わり</span>個人の経験だけに閉じず、学級の困りごとや願いを同僚に開く</li>
+          <li><span>授業とのつながり</span>心理的な安心感が、授業での「聴き合い・学び合い」を支える</li>
+        </ul>
+      </div>
+    </div>
+    <div class="goals-grid">
+      <div class="goal-col">
+        <p class="goal-kicker">GOAL 01 · 教職員・教育実践活動の姿</p>
+        <h3 class="goal-title">互いに見方から学び合う教師集団</h3>
+        <p class="goal-text">目指す子どもの姿を教職員で共有し、それぞれの教師が子どもの実態に応じた教育実践を行うとともに、子どもの姿をもとに実践の改善を続けている。また、子どもの姿について語り合い、互いの見方や考え方から学ぶことを通して、学校全体で学級経営や授業実践の充実を図ろうとする教師集団になっている。</p>
+      </div>
+      <div class="goal-col">
+        <p class="goal-kicker">GOAL 02 · 子どもの変容の姿</p>
+        <h3 class="goal-title">自分のよさを生かし、認め合う南小っ子</h3>
+        <p class="goal-text">自分のよさや成長に気付き、それを生かそうとする子ども。そして、互いのよさや違いを認め合い、仲間とともに自分たちの学びや生活をよりよくしようとする子ども。日常の生活と授業の両面で、その姿が息づいている。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" class="cinema-section reveal" aria-labelledby="voices-heading">
+    <div class="section-header">
+      <span class="mast-kicker">PROTAGONISTS · STAFFROOM DIALOGUE</span>
+      <h2 id="voices-heading" class="section-title">職員室の対話：3人の視点と4つの場面</h2>
+      <p class="section-subline">REAL VOICES BEFORE AND AFTER DIALOGUE</p>
+    </div>
+    <div class="cast-grid">
+      <article class="cast-card">
+        <div class="cast-card-head">
+          <div class="cast-emblem" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="10" r="4.5" stroke="var(--tertiary)" stroke-width="1.2"/><path d="M5 24c1-4.5 4.5-7 9-7s8 2.5 9 7" stroke="var(--on-surface)" stroke-width="1.2"/></svg></div>
+          <div><p class="cast-role">PROTAGONIST 01</p><h3 class="cast-name">異動してきた教員</h3></div>
+        </div>
+        <p class="cast-voice">本校のこれまでの歩みや文化がまだ手探りで、少し緊張している。「新しい研究テーマの言葉」がないことに最初は驚いたが、教育目標そのものだと知り、学校が向かう方向がすとんと腑に落ちる。</p>
+      </article>
+      <article class="cast-card">
+        <div class="cast-card-head">
+          <div class="cast-emblem" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect x="6" y="5" width="16" height="18" stroke="var(--on-surface)" stroke-width="1.2"/><line x1="9.5" y1="10" x2="18.5" y2="10" stroke="var(--tertiary)" stroke-width="1.2"/><line x1="9.5" y1="14" x2="16.5" y2="14" stroke="var(--tertiary)" stroke-width="1.2"/></svg></div>
+          <div><p class="cast-role">PROTAGONIST 02</p><h3 class="cast-name">若手・中堅の担任</h3></div>
+        </div>
+        <p class="cast-voice">「授業研究も大切だけれど、今は学級の落ち着きや雰囲気づくりで手一杯」「また新しい仕事や完璧な指導案が増えるのか」と不安を抱えていたが、日々の困りごとをそのまま持ち寄ってよい場だと知り表情が緩む。</p>
+      </article>
+      <article class="cast-card">
+        <div class="cast-card-head">
+          <div class="cast-emblem" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="9" stroke="var(--tertiary)" stroke-width="1.2"/><circle cx="14" cy="14" r="3.5" stroke="var(--on-surface)" stroke-width="1.2"/><line x1="14" y1="2" x2="14" y2="5" stroke="var(--tertiary)" stroke-width="1.2"/></svg></div>
+          <div><p class="cast-role">PROTAGONIST 03</p><h3 class="cast-name">研究推進担当</h3></div>
+        </div>
+        <p class="cast-voice">学級と授業を切り離さず、両輪で支え合う設計を届ける案内役。公開して評価し合う場ではなく、「失敗しても大丈夫な検討の場」として、子どもを見取る楽しさを同僚と分かち合いたいと願っている。</p>
+      </article>
+    </div>
+    <div class="script-panel">
+      <div class="script-header">
+        <div><span class="figure-label">SCREENPLAY EXCERPT</span><h3 id="script-scene-heading" class="wheel-detail-title" style="margin:0;">SCENE I：主題への驚き</h3></div>
+        <div class="script-tabs" role="tablist" aria-label="対話シーン切替">
+          <button type="button" class="script-tab is-active" onclick="selectScriptScene(0)">SCENE I</button>
+          <button type="button" class="script-tab" onclick="selectScriptScene(1)">SCENE II</button>
+          <button type="button" class="script-tab" onclick="selectScriptScene(2)">SCENE III</button>
+          <button type="button" class="script-tab" onclick="selectScriptScene(3)">SCENE IV</button>
+        </div>
+      </div>
+      <div class="script-body">
+        <div id="script-lines" class="dialogue-lines">
+          <div class="dialogue-line"><p class="dialogue-speaker">異動してきた教員</p><p class="dialogue-text">「あの、今年の研究テーマって、新しいスローガンや横文字のキーワードはないんですか？」</p></div>
+          <div class="dialogue-line"><p class="dialogue-speaker">研究推進担当</p><p class="dialogue-text">「はい。あえて学校の教育目標と同じ『自分のよさを伸ばすとともに、互いに認め合う南小っ子の育成』にしました。目指す姿は、ひとつの方が迷わずに済みますから。」</p></div>
+        </div>
+        <aside class="script-note"><p class="script-note-label">設計の意図（NOTE）</p><p id="script-note-text" class="script-note-text">研究のためだけの別目標を立てず、普段の教育目標と完全に一致させることで、「何を目指しているのか」を新任・転入の教職員も含めて即座に共有できる状態をつくる。</p></aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="design" class="cinema-section reveal" aria-labelledby="design-heading">
+    <div class="section-header">
+      <span class="mast-kicker">PRODUCTION DESIGN · 5W1H &amp; CYCLE</span>
+      <h2 id="design-heading" class="section-title">制作設計図：誰が、いつ、どのように</h2>
+      <p class="section-subline">ANNUAL RESEARCH ARCHITECTURE</p>
+    </div>
+    <div class="matrix-5w1h">
+      <div class="matrix-cell"><p class="matrix-key">WHO｜誰が</p><h3 class="matrix-title">全教職員が</h3><p class="matrix-body">学級担任だけでなく、専科や特別支援、学年や管理職を含めた全教職員が当事者として参画する。</p></div>
+      <div class="matrix-cell"><p class="matrix-key">WHOM｜誰に</p><h3 class="matrix-title">全児童へ、そして互いに</h3><p class="matrix-body">全児童に対して実践を届けると同時に、教職員同士が互いに学び合い、支え合う対象となる。</p></div>
+      <div class="matrix-cell"><p class="matrix-key">WHAT｜何を</p><h3 class="matrix-title">実態に応じた実践と対話</h3><p class="matrix-body">目指す子どもの姿に向けた学級ごとの教育実践と、見取りや実践について語り合い理解を深める取組。</p></div>
+      <div class="matrix-cell"><p class="matrix-key">WHERE｜どこで</p><h3 class="matrix-title">日常と研修のあらゆる場で</h3><p class="matrix-body">毎日の学校生活や授業、学年会、校内研修など、特別なイベントに限らない日常の現場において。</p></div>
+      <div class="matrix-cell"><p class="matrix-key">WHEN｜いつ</p><h3 class="matrix-title">年間を通じ、対話は年5回以上</h3><p class="matrix-body">年間を通じた日常の教育活動のなかで実践し、さらに年5回以上、子どもの姿をもとに語り合う場を設ける。</p></div>
+      <div class="matrix-cell"><p class="matrix-key">HOW｜どのように</p><h3 class="matrix-title">実践と振り返りの年間循環</h3><p class="matrix-body">目指す姿の共有、実態の見取りと実践、同僚との対話、気付きの還元という4つの過程を年間で繰り返す。</p></div>
+    </div>
+    <div class="cycle-box">
+      <div class="cycle-steps-nav" role="tablist" aria-label="年間実践サイクルの段階">
+        <button type="button" class="cycle-step-btn is-active" onclick="selectCycleStep(0)"><span class="cycle-step-num">STEP 01</span><span class="cycle-step-label">目指す姿を共有する</span></button>
+        <button type="button" class="cycle-step-btn" onclick="selectCycleStep(1)"><span class="cycle-step-num">STEP 02</span><span class="cycle-step-label">見取り、手立てを実践する</span></button>
+        <button type="button" class="cycle-step-btn" onclick="selectCycleStep(2)"><span class="cycle-step-num">STEP 03</span><span class="cycle-step-label">子どもの姿を語り合う</span></button>
+        <button type="button" class="cycle-step-btn" onclick="selectCycleStep(3)"><span class="cycle-step-num">STEP 04</span><span class="cycle-step-label">レンズを磨き、次へ生かす</span></button>
+      </div>
+      <div class="cycle-detail-grid">
+        <div>
+          <p id="cycle-detail-kicker" class="wheel-detail-kicker">PHASE 01 · SHARED VISION</p>
+          <h3 id="cycle-detail-title" class="cycle-detail-title">「どんな南小っ子を願うか」を最初に揃える</h3>
+          <p id="cycle-detail-text" class="cycle-detail-text">年度の始まりに、教育目標に込められた目指す子どもの姿を全教職員で共有する。立派な定義を暗記するのではなく、「自分のクラスで、子どもがどんな表情をしていたらうれしいか」を自分の言葉で確かめ合うところから始まる。</p>
+        </div>
+        <div class="cycle-smallstep"><p class="cycle-smallstep-label">日々のなかの小さな一歩</p><p id="cycle-smallstep-text" class="cycle-smallstep-text">まずは「今年、このクラスで大切にしたい子どもの姿をひとつだけ」メモに書き留める。指導案の形式ではなく、日常の観察から始める。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="indicators" class="cinema-section reveal" aria-labelledby="indicators-heading">
+    <div class="section-header">
+      <span class="mast-kicker">EVIDENCE &amp; CHRONICLE · FOUR INDICATORS</span>
+      <h2 id="indicators-heading" class="section-title">変容を見つめる4つの記録指標</h2>
+      <p class="section-subline">HOW WE OBSERVE GROWTH ACROSS THE YEAR</p>
+    </div>
+    <div class="indicators-grid">
+      <article class="indicator-card"><div class="indicator-head"><span class="indicator-num">指標 01｜取組指標</span><span class="indicator-tool">実施回数・実践記録</span></div><h3 class="indicator-title">対話の場と、その後の実践への還元</h3><p class="indicator-body">子どもの姿をもとに自分の学級や教育実践について教師同士で語り合う機会を年間5回以上設けたか。そして、対話を通して得られた気付きや学びを、その後の教育実践に生かしていたかを見つめる。</p></article>
+      <article class="indicator-card"><div class="indicator-head"><span class="indicator-num">指標 02｜成果指標（子ども）</span><span class="indicator-tool">児童アンケート・hyper-QU</span></div><h3 class="indicator-title">安心感と自己肯定の広がり</h3><p class="indicator-body">自分のよさや成長に気付き生かそうとしている子ども、仲間から認められていると感じ安心して学級生活を送れている子どもの割合が増えたかを、児童アンケートおよび hyper-QU の学級満足度尺度の結果から捉える。</p></article>
+      <article class="indicator-card"><div class="indicator-head"><span class="indicator-num">指標 03｜成果指標（保護者）</span><span class="indicator-tool">学校評価アンケート</span></div><h3 class="indicator-title">家庭のまなざしに映る子どもの変化</h3><p class="indicator-body">子どもが自分のよさを伸ばしていることや、仲間と互いに認め合いながら学校生活を送っていることについて、肯定的に捉えている保護者の割合が増加したかを学校評価アンケートの結果から捉える。</p></article>
+      <article class="indicator-card"><div class="indicator-head"><span class="indicator-num">指標 04｜質的評価（自分の捉え）</span><span class="indicator-tool">対話記録・実践の振り返り</span></div><h3 class="indicator-title">見取るレンズと実践改善の深まり</h3><p class="indicator-body">日常の学校生活や授業の具体的な子どもの姿から目指す姿への接近を捉える。さらに、教師同士の対話内容や実践の振り返りから、教師自身の子どもに対する見方や捉え方がどう変容し、実践改善につながったかを捉える。</p></article>
+    </div>
+    <div class="timeline-panel">
+      <div class="timeline-header">
+        <div><span class="figure-label">ANNUAL RHYTHM</span><h3 class="timeline-title">年間5回以上の対話と、記録の節目</h3></div>
+        <div class="timeline-legend">
+          <span class="legend-item"><span class="legend-mark-dialogue"></span>子どもの姿を語り合う会（年5回以上）</span>
+          <span class="legend-item"><span class="legend-mark-survey"></span>アンケート・評価の節目</span>
+        </div>
+      </div>
+      <div class="timeline-svg-wrap">
+        <svg viewBox="0 0 760 150" role="img" aria-label="年間対話スケジュールと調査の節目タイムライン">
+          <line x1="40" y1="72" x2="720" y2="72" stroke="var(--outline-variant)" stroke-width="1"/>
+          <line x1="40" y1="72" x2="720" y2="72" stroke="var(--outline)" stroke-width="1" stroke-dasharray="2 6"/>
+          <g fill="var(--secondary)" font-size="11" text-anchor="middle">
+            <text x="65" y="108">4月</text><text x="190" y="108">6月</text><text x="315" y="108">9月</text><text x="440" y="108">11月</text><text x="565" y="108">1月</text><text x="690" y="108">3月</text>
+          </g>
+          <g id="timeline-markers">
+            <rect class="tl-marker" data-idx="0" x="57" y="64" width="16" height="16" fill="var(--data-1)" stroke="var(--on-surface)" stroke-width="1.5"/>
+            <text x="65" y="45" text-anchor="middle" fill="var(--tertiary)" font-size="11">第1回</text>
+            <rect class="tl-marker" data-idx="1" x="182" y="64" width="16" height="16" fill="var(--data-1)" stroke="var(--outline)" stroke-width="1"/>
+            <rect x="180" y="118" width="20" height="12" fill="none" stroke="var(--data-4)" stroke-width="1"/>
+            <text x="190" y="45" text-anchor="middle" fill="var(--tertiary)" font-size="11">第2回</text>
+            <text x="190" y="142" text-anchor="middle" fill="var(--data-4)" font-size="10">QU前期</text>
+            <rect class="tl-marker" data-idx="2" x="307" y="64" width="16" height="16" fill="var(--data-1)" stroke="var(--outline)" stroke-width="1"/>
+            <text x="315" y="45" text-anchor="middle" fill="var(--tertiary)" font-size="11">第3回</text>
+            <rect class="tl-marker" data-idx="3" x="432" y="64" width="16" height="16" fill="var(--data-1)" stroke="var(--outline)" stroke-width="1"/>
+            <rect x="430" y="118" width="20" height="12" fill="none" stroke="var(--data-4)" stroke-width="1"/>
+            <text x="440" y="45" text-anchor="middle" fill="var(--tertiary)" font-size="11">第4回</text>
+            <text x="440" y="142" text-anchor="middle" fill="var(--data-4)" font-size="10">学校評価</text>
+            <rect class="tl-marker" data-idx="4" x="557" y="64" width="16" height="16" fill="var(--data-1)" stroke="var(--outline)" stroke-width="1"/>
+            <rect x="555" y="118" width="20" height="12" fill="none" stroke="var(--data-4)" stroke-width="1"/>
+            <text x="565" y="45" text-anchor="middle" fill="var(--tertiary)" font-size="11">第5回</text>
+            <text x="565" y="142" text-anchor="middle" fill="var(--data-4)" font-size="10">QU後期</text>
+            <rect class="tl-marker" data-idx="5" x="682" y="64" width="16" height="16" fill="var(--primary-container)" stroke="var(--tertiary)" stroke-width="1.5"/>
+            <text x="690" y="45" text-anchor="middle" fill="var(--on-surface)" font-size="11">総括</text>
+          </g>
+        </svg>
+      </div>
+      <div class="timeline-buttons" role="tablist" aria-label="年間スケジュール詳細選択">
+        <button type="button" class="timeline-btn is-active" onclick="selectTimelineStep(0)">4月｜第1回</button>
+        <button type="button" class="timeline-btn" onclick="selectTimelineStep(1)">6月｜第2回</button>
+        <button type="button" class="timeline-btn" onclick="selectTimelineStep(2)">9月｜第3回</button>
+        <button type="button" class="timeline-btn" onclick="selectTimelineStep(3)">11月｜第4回</button>
+        <button type="button" class="timeline-btn" onclick="selectTimelineStep(4)">1月｜第5回</button>
+        <button type="button" class="timeline-btn" onclick="selectTimelineStep(5)">3月｜まとめ</button>
+      </div>
+      <div class="timeline-detail">
+        <div>
+          <p id="tl-month" class="timeline-detail-month">APRIL · SESSION 01</p>
+          <h4 id="tl-heading" class="timeline-detail-heading">第1回 対話会：目指す子どもの姿の共有と出発</h4>
+          <p id="tl-desc" class="timeline-detail-desc">新年度の出会いのなかで感じた学級や子どもたちの最初の印象を持ち寄り、「今年どんな姿を大切にしていきたいか」を語り合う。異動してきた教員にとっても、学校の願いを受け取る最初の場となる。</p>
+        </div>
+        <div class="timeline-detail-check"><p class="timeline-detail-check-label">この節目の記録視点</p><p id="tl-check" class="timeline-detail-check-text">取組指標（第1回実施）および質的評価のベースライン。完璧な計画ではなく「まず見取ってみたい姿」を言葉にしておく。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" class="cinema-section reveal" aria-labelledby="guide-heading">
+    <div class="section-header">
+      <span class="mast-kicker">EPILOGUE · PARTICIPATION GUIDE</span>
+      <h2 id="guide-heading" class="section-title">参画のしおり：あなたの立場から始める一歩</h2>
+      <p class="section-subline">CHOOSE YOUR PERSPECTIVE</p>
+    </div>
+    <div class="guide-roles" role="tablist" aria-label="立場別参画ガイド">
+      <button type="button" class="role-btn is-active" onclick="selectGuideRole(0)">2027年度着任した先生</button>
+      <button type="button" class="role-btn" onclick="selectGuideRole(1)">学級づくりに向き合う担任</button>
+      <button type="button" class="role-btn" onclick="selectGuideRole(2)">授業づくりを深めたい先生</button>
+      <button type="button" class="role-btn" onclick="selectGuideRole(3)">学年会・推進を支える先生</button>
+    </div>
+    <div class="guide-card">
+      <div>
+        <p id="guide-kicker" class="guide-kicker">FOR NEWCOMERS · 転入された方へ</p>
+        <h3 id="guide-title" class="guide-title">これまでの歩みを聞きながら、新しい風を届ける</h3>
+        <p id="guide-text" class="guide-text">前の学校との違いに戸惑うのは自然なことです。今年度の主題は教育目標そのものなので、専門用語を覚える必要はありません。他の先生の語りを聴きながら、「自分の目にはこの子がこう映った」という新鮮な視点をぜひ言葉にしてみてください。</p>
+        <p id="guide-promise" class="guide-promise">安心の約束：指導案の形式や「こうあるべき」に縛られず、まずは一人の子どもの具体的なエピソードから語り合います。</p>
+      </div>
+      <div class="guide-checklist">
+        <div class="guide-step-item"><span class="guide-step-label">第1回対話会に持ち寄るもの</span><span id="guide-bring" class="guide-step-val">最近気になった子どもの表情や一言のメモひとつ</span></div>
+        <div class="guide-step-item"><span class="guide-step-label">日常の小さなアクション</span><span id="guide-action" class="guide-step-val">隣のクラスの先生の「見取り方」を雑談のなかでひとつ尋ねてみる</span></div>
+        <div class="guide-step-item"><span class="guide-step-label">対話のルール</span><span id="guide-rule" class="guide-step-val">評価の場ではなく検討の場。相手のよさを見つけて伝え合う</span></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="page-shell">
+    <p class="footer-title">教室のレンズ</p>
+    <p class="footer-meta">安城市立安城南部小学校｜2027年度 校内研究デザイン特設ページ</p>
+    <p class="footer-note">主題：自分のよさを伸ばすとともに、互いに認め合う南小っ子の育成。<br>日常の学校生活と授業、その両輪から生まれる小さな変化を、全教職員で見取り、語り合う一年の設計図。</p>
+  </div>
+</footer>
+
+<script>
+const TRAILER_SCENES = [
+  { timecode:`SCENE 01 / 05 · 00:00`, tag:`SCENE 01 · 問い`, title:`今年の研究テーマに、新しいスローガンはない。`, text:`研究主題は、あえて学校の教育目標『自分のよさを伸ばすとともに、互いに認め合う南小っ子の育成』と同じにした。目指す方向がひとつであるほど、日々の実践は迷わずに済むからだ。`, quote:`「目標がひとつだから、今日からの授業も学級づくりも、同じ方向を向いていける。」`, svg:`<svg viewBox="0 0 320 200" fill="none"><rect x="20" y="20" width="280" height="160" stroke="var(--outline-variant)" stroke-width="1"/><circle cx="160" cy="100" r="56" stroke="var(--tertiary)" stroke-width="1.2"/><circle cx="160" cy="100" r="34" stroke="var(--on-surface)" stroke-width="1"/><line x1="160" y1="30" x2="160" y2="170" stroke="var(--outline)" stroke-width="0.8"/><line x1="90" y1="100" x2="230" y2="100" stroke="var(--outline)" stroke-width="0.8"/><text x="160" y="104" text-anchor="middle" fill="var(--tertiary)" font-size="11" letter-spacing="3">ONE GOAL</text></svg>` },
+  { timecode:`SCENE 02 / 05 · 00:10`, tag:`SCENE 02 · 本音`, title:`「授業の工夫もしたい。でも、学級づくりで手一杯で……。」`, text:`教職員の構成が変わり、これまでの願いが共有されにくくなるなかで生まれる戸惑い。日常に落ち着かない様子が見られる学級を前に、担任が一人で抱え込んでしまう現実がある。`, quote:`「また新しい仕事や、完璧な指導案を求められるのではないかという不安があった。」`, svg:`<svg viewBox="0 0 320 200" fill="none"><rect x="20" y="20" width="280" height="160" stroke="var(--outline-variant)" stroke-width="1"/><rect x="55" y="55" width="90" height="90" stroke="var(--outline)" stroke-width="1"/><rect x="175" y="55" width="90" height="90" stroke="var(--data-3)" stroke-width="1.2"/><line x1="145" y1="100" x2="175" y2="100" stroke="var(--outline)" stroke-width="1" stroke-dasharray="3 3"/><text x="100" y="104" text-anchor="middle" fill="var(--on-surface-variant)" font-size="11">授業の悩み</text><text x="220" y="104" text-anchor="middle" fill="var(--data-3)" font-size="11">学級の悩み</text></svg>` },
+  { timecode:`SCENE 03 / 05 · 00:22`, tag:`SCENE 03 · 両輪`, title:`授業研究と学級経営は、ひとつの両輪。`, text:`聴き合い、学び合う授業づくりと、子どもが安心して自分を出せる学級づくり。どちらか一方だけでは進まないからこそ、個々の力量に委ねず学校全体で両輪を回していく。`, quote:`「授業研究は、学級経営と切り離して考えることはできない。」`, svg:`<svg viewBox="0 0 320 200" fill="none"><rect x="20" y="20" width="280" height="160" stroke="var(--outline-variant)" stroke-width="1"/><circle cx="115" cy="100" r="46" stroke="var(--tertiary)" stroke-width="1.5"/><circle cx="205" cy="100" r="46" stroke="var(--on-surface)" stroke-width="1.5"/><line x1="115" y1="100" x2="205" y2="100" stroke="var(--tertiary)" stroke-width="1.5"/><text x="115" y="104" text-anchor="middle" fill="var(--tertiary)" font-size="11">学級経営</text><text x="205" y="104" text-anchor="middle" fill="var(--on-surface)" font-size="11">授業研究</text></svg>` },
+  { timecode:`SCENE 04 / 05 · 00:34`, tag:`SCENE 04 · 検討の場`, title:`評価し合う「公開」ではなく、失敗を許し合う「検討の場」へ。`, text:`年5回以上、日常や授業における子どもの具体的な姿を持ち寄り、同僚と語り合う。人の見方に触れることで、自分自身の学級を見取るレンズが少しずつ磨かれていく。`, quote:`「特別な指導案じゃなくていい。あの子の一言から、語り合いを始めよう。」`, svg:`<svg viewBox="0 0 320 200" fill="none"><rect x="20" y="20" width="280" height="160" stroke="var(--outline-variant)" stroke-width="1"/><circle cx="105" cy="100" r="24" stroke="var(--on-surface)" stroke-width="1"/><circle cx="160" cy="100" r="24" stroke="var(--tertiary)" stroke-width="1.5"/><circle cx="215" cy="100" r="24" stroke="var(--data-4)" stroke-width="1"/><text x="160" y="152" text-anchor="middle" fill="var(--tertiary)" font-size="11" letter-spacing="2">5+ DIALOGUES / YEAR</text></svg>` },
+  { timecode:`SCENE 05 / 05 · 00:46`, tag:`SCENE 05 · 変容`, title:`「あの子、自分のよさに気付き始めたね。」`, text:`小さな実践と振り返りを重ねた先に見えてくるのは、安心して自分を出し、仲間の違いを認め合いながら学びと生活をよりよくしようとする子どもたちの姿だ。`, quote:`「子どもたちの変化を、職員室のみんなで一緒に喜べる一年にしたい。」`, svg:`<svg viewBox="0 0 320 200" fill="none"><rect x="20" y="20" width="280" height="160" stroke="var(--outline-variant)" stroke-width="1"/><polyline points="50,140 105,126 160,104 215,82 270,58" stroke="var(--tertiary)" stroke-width="1.8" fill="none"/><circle cx="105" cy="126" r="3" fill="var(--on-surface)"/><circle cx="160" cy="104" r="3" fill="var(--on-surface)"/><circle cx="215" cy="82" r="3" fill="var(--on-surface)"/><circle cx="270" cy="58" r="4" fill="var(--tertiary)"/><text x="160" y="160" text-anchor="middle" fill="var(--on-surface-variant)" font-size="10" letter-spacing="2">GROWTH OVER THE YEAR</text></svg>` }
+];
+const WHEEL_DATA = {
+  class: { kicker:`WHEEL I · CLASSROOM FOUNDATION`, title:`学級経営：安心して自分を出し合える土台`, desc:`授業だけを切り離すのではなく、日常の落ち着きや仲間同士の安心感に目を向ける。子どもが「ここなら自分の考えを出しても大丈夫」と感じられることが、すべての学びの出発点になる。`, items:[{label:`着目する子どもの姿`,text:`日常の学校生活における表情、つぶやき、仲間との関わり方`},{label:`教師の関わり`,text:`個人の経験だけに閉じず、学級の困りごとや願いを同僚に開く`},{label:`授業とのつながり`,text:`心理的な安心感が、授業での「聴き合い・学び合い」を支える`}] },
+  lens: { kicker:`CORE LENS · PEER DIALOGUE`, title:`教師の対話：見取りのレンズを磨き合う`, desc:`年間5回以上、子どもの具体的な姿を手掛かりに教師同士が自らの見取りや実践を語り合う。同僚の視点に触れることで、無意識だった自分の捉え方を自覚し、新たな視点を得る。`, items:[{label:`語り合いの手掛かり`,text:`抽象的な論評ではなく、目の前の子どもの具体的な事実や姿`},{label:`得られる変化`,text:`自分の学級の見方を客観視し、手立ての幅が自然に広がる`},{label:`場の約束`,text:`公開・評価ではなく、互いの実践を肯定的に支え合う検討の場`}] },
+  lesson: { kicker:`WHEEL II · LESSON PRACTICE`, title:`授業研究：聴き合い、学び合う授業の継承`, desc:`本校が大切にしてきた「学びの共同体」の考えを土台に、一人ひとりの子どもが自分のよさを発揮し、仲間の考えと響き合える授業を学級の実態に合わせてつくり直す。`, items:[{label:`大切にする文化`,text:`互いに聴き合い、わからなさや気付きを出し合える学びの場`},{label:`学級とのつながり`,text:`授業のなかの関わり合いが、学級の仲間意識と安心感を育む`},{label:`検証の視点`,text:`子どもが自分のよさや成長に気付き、生かそうとしているか`}] }
+};
+const SCRIPT_SCENES = [
+  { heading:`SCENE I：主題への驚き`, lines:[{speaker:`異動してきた教員`,text:`「あの、今年の研究テーマって、新しいスローガンや横文字のキーワードはないんですか？」`},{speaker:`研究推進担当`,text:`「はい。あえて学校の教育目標と同じ『自分のよさを伸ばすとともに、互いに認め合う南小っ子の育成』にしました。目指す姿は、ひとつの方が迷わずに済みますから。」`}], note:`研究のためだけの別目標を立てず、普段の教育目標と完全に一致させることで、「何を目指しているのか」を新任・転入の教職員も含めて即座に共有できる状態をつくる。` },
+  { heading:`SCENE II：日々の本音`, lines:[{speaker:`若手・中堅の担任`,text:`「実は、授業の工夫も大事だとはわかっているんですが、今は学級の落ち着きや雰囲気づくりだけで手一杯で……。」`},{speaker:`研究推進担当`,text:`「その悩みこそが、今年の研究のど真ん中です。授業研究は学級経営と切り離せないからこそ、今年はこの両輪で支え合いながら進めたいんです。」`}], note:`現場が最も切実に感じている「学級づくりの課題」を研究の周辺に追いやらず、真正面から主題と結びつけることで、毎日の仕事と研究を地続きにする。` },
+  { heading:`SCENE III：重荷を下ろす`, lines:[{speaker:`若手・中堅の担任`,text:`「でも、また分厚い指導案を書いたり、完璧な公開授業を求められたりするのでしょうか。」`},{speaker:`研究推進担当`,text:`「特別な指導案づくりは不要です。公開して評価し合う場ではなく、年5回以上、子どもの具体的な姿を持ち寄って語り合う『検討の場』から始めましょう。」`}], note:`失敗を恐れて構えてしまうハードルを取り除き、誰もが参加しやすい具体的な形（具体的な子どもの姿を持ち寄る対話）へと負担を調律する。` },
+  { heading:`SCENE IV：変化を喜ぶ`, lines:[{speaker:`異動してきた教員`,text:`「失敗しても大丈夫で、互いの見取りを共有できる場なら安心ですね。」`},{speaker:`若手・中堅の担任`,text:`「他の先生の目線が入ると、見方が変わりますね。子どもたちがどう変化していくか、次の対話会が楽しみになってきました。」`}], note:`外部からの評価だけでなく、日々の実践のなかで子どもや自身の見方の変化を実感し、同僚と認め合うことが、一年間の継続的な原動力になる。` }
+];
+const CYCLE_STEPS = [
+  { kicker:`PHASE 01 · SHARED VISION`, title:`「どんな南小っ子を願うか」を最初に揃える`, text:`年度の始まりに、教育目標に込められた目指す子どもの姿を全教職員で共有する。立派な定義を暗記するのではなく、「自分のクラスで、子どもがどんな表情をしていたらうれしいか」を自分の言葉で確かめ合うところから始まる。`, smallstep:`まずは「今年、このクラスで大切にしたい子どもの姿をひとつだけ」メモに書き留める。指導案の形式ではなく、日常の観察から始める。` },
+  { kicker:`PHASE 02 · DAILY PRACTICE`, title:`実態を見取り、目の前の学級に合う手立てを試す`, text:`一律のマニュアルをなぞるのではなく、それぞれの教師が自分の学級の子どもの実態を見取り、必要な手立てを考えて日常の生活や授業のなかで試行的に実践する。小さな工夫の積み重ねが、検討の大切な材料になる。`, smallstep:`「朝の会のひと言」「授業のペアでの聴き方」など、明日からすぐ試せる小さな手立てをひとつ選び、子どもの反応を観察してみる。` },
+  { kicker:`PHASE 03 · DIALOGUE (5+ TIMES)`, title:`子どもの具体的な姿を持ち寄り、同僚と語り合う`, text:`年間5回以上設けられる対話の機会に、日々の授業や生活で見えた子どもの姿を持ち寄る。「うまくいったこと」だけでなく「迷っていること」も率直に語り合い、互いの見取り方や捉え方を交換する。`, smallstep:`「この場面で、Aさんがこんなつぶやきをした」という事実を1〜2分共有するだけでも十分。肯定的な視点から聴き合うことを大切にする。` },
+  { kicker:`PHASE 04 · REFINE THE LENS`, title:`新たな視点を持ち帰り、再び子どもの姿から振り返る`, text:`同僚との対話で自覚した自分の見方の癖や、新しく得た視点を翌日の実践に生かす。そして、その実践の後に子どもがどう変わったかを再び見取り、年間を通してこの循環を丁寧につないでいく。`, smallstep:`対話会で得たヒントをひとつだけ試したあと、「自分の見方がどう変わったか」「子どもにどんな変化があったか」を一行振り返る。` }
+];
+const TIMELINE_STEPS = [
+  { month:`APRIL · SESSION 01`, heading:`第1回 対話会：目指す子どもの姿の共有と出発`, desc:`新年度の出会いのなかで感じた学級や子どもたちの最初の印象を持ち寄り、「今年どんな姿を大切にしていきたいか」を語り合う。異動してきた教員にとっても、学校の願いを受け取る最初の場となる。`, check:`取組指標（第1回実施）および質的評価のベースライン。完璧な計画ではなく「まず見取ってみたい姿」を言葉にしておく。` },
+  { month:`JUNE · SESSION 02 & SURVEY I`, heading:`第2回 対話会 ＋ 児童アンケート・hyper-QU（前期）`, desc:`4月からの日常と授業で見えてきた学級の実態や小さな手立ての手応えを持ち寄る。あわせて前期の児童アンケート・hyper-QUを実施し、子ども自身が感じている学級の安心感や認められ感を客観的に捉える。`, check:`成果指標②の前期データ（学級満足度尺度）と、教師の見取りを重ね合わせて、夏休み前の手立てを微調整する。` },
+  { month:`SEPTEMBER · SESSION 03`, heading:`第3回 対話会：2学期の実態と「見取りのレンズ」の更新`, desc:`行事や日々の学びが深まる秋に向けて、前期のアンケート結果や夏休み明けの子どもの変化を手掛かりに語り合う。学級経営と授業研究の両面から、一人ひとりの子どもへの関わり方を見直す。`, check:`質的評価（指標④）：春先と比べて「自分の子どもへの見方がどう広がったか」を対話のなかで意識的に言葉にする。` },
+  { month:`NOVEMBER · SESSION 04 & SCHOOL EVAL`, heading:`第4回 対話会 ＋ 学校評価アンケート`, desc:`授業での「聴き合い・学び合い」と学級の安心感がどのように結びついてきたかを振り返る。学校評価アンケートを通して、保護者の目から見た子どもの伸びや仲間との関わりを受け止める。`, check:`成果指標③（保護者からの肯定的な捉え）を確認し、家庭と学校で見えている子どもの成長を照らし合わせる。` },
+  { month:`JANUARY · SESSION 05 & SURVEY II`, heading:`第5回 対話会 ＋ 児童アンケート・hyper-QU（後期）`, desc:`後期の児童アンケートおよび hyper-QU の結果と、日常の具体的なエピソードを突き合わせ、子どもたちの変容を学校全体で確かめ合う。「あの子がこう変わった」という実感を喜び合う節目。`, check:`成果指標②の前後比較と、年5回以上の対話達成（指標①）を確認。次学期の仕上げに向けた手立てを共有する。` },
+  { month:`MARCH · ANNUAL EPILOGUE`, heading:`年間の質的総括：見取りの変容を次年度へつなぐ`, desc:`一年間の対話記録と実践の振り返りをもとに、子どもたちが目指す姿にどう近づいたか、そして私たち教師集団の見方や捉え方がどう深まったかをまとめる。その財産が、来春また新しい仲間に手渡される。`, check:`4つの指標すべてを統合し、次年度の校内研究・学級経営へとつながる具体的な知見を記録として残す。` }
+];
+const GUIDE_ROLES = [
+  { kicker:`FOR NEWCOMERS · 転入された方へ`, title:`これまでの歩みを聞きながら、新しい風を届ける`, text:`前の学校との違いに戸惑うのは自然なことです。今年度の主題は教育目標そのものなので、専門用語を覚える必要はありません。他の先生の語りを聴きながら、「自分の目にはこの子がこう映った」という新鮮な視点をぜひ言葉にしてみてください。`, promise:`安心の約束：指導案の形式や「こうあるべき」に縛られず、まずは一人の子どもの具体的なエピソードから語り合います。`, bring:`最近気になった子どもの表情や一言のメモひとつ`, action:`隣のクラスの先生の「見取り方」を雑談のなかでひとつ尋ねてみる`, rule:`評価の場ではなく検討の場。相手のよさを見つけて伝え合う` },
+  { kicker:`FOR HOMEROOM TEACHERS · 学級づくりに向き合う担任へ`, title:`日々の「手一杯」を、研究の出発点にする`, text:`学級が落ち着かないときほど、「研究どころではない」と感じてしまいがちです。けれど今年度は、学級経営そのものが研究の両輪の片方です。抱えている課題やうまくいかなかった場面こそ、同僚と知恵を出し合う大切なテーマになります。`, promise:`安心の約束：成功事例だけを見せる場ではありません。「ここが難しかった」をそのまま共有して大丈夫です。`, bring:`学級のなかで「いま一番気になっている場面」の話`, action:`明日の学級活動や授業で、小さな働きかけをひとつだけ試してみる`, rule:`一人で背負い込まず、年5回の対話で他の先生の視点を借りる` },
+  { kicker:`FOR LESSON EXPLORERS · 授業づくりを深めたい方へ`, title:`「聴き合い」を、学級の安心感とつなぎ直す`, text:`これまで培ってきた「学びの共同体」の授業づくりを、学級の日常と結びつけて捉え直します。「なぜこの場面で子どもが発言できたのか」「なぜ聴き合えたのか」を、授業の技術だけでなく学級での関係性から見つめていきます。`, promise:`安心の約束：形式的な研究授業のための準備ではなく、日常の1時間の授業での子どもの変化を大切にします。`, bring:`授業中に見られた、子どもの思いがけない「聴き合い」の瞬間`, action:`授業後の数分で「今日、自分のよさを出せていた子」を思い浮かべる`, rule:`授業の工夫と学級の空気をセットで語り、互いの実践に還元する` },
+  { kicker:`FOR GRADE & RESEARCH LEADS · 学年会・推進を支える方へ`, title:`誰もが話しやすい「心理的に安全な対話」をひらく`, text:`研究を「やらされる仕事」にしないための要は、語り合いの空気づくりです。学年会や校内研修の場で、否定から入らず「その見方は素敵ですね」と受け止め合うルールを率先して体現することで、若手もベテランも学び合える集団が育ちます。`, promise:`安心の約束：多忙な日常に負担を上乗せするのではなく、既存の学年会や研修の時間を「意味のある対話」に整えます。`, bring:`メンバーが気負わず話せる問いかけと、肯定的なフィードバックの姿勢`, action:`「最近、クラスでちょっとうれしかった変化」から対話会を始めてみる`, rule:`誰が何を工夫したかを具体的に認め合い、小さな手応えを学校全体に広げる` }
+];
+let currentTrailerIdx = 0, trailerTimer = null, isTrailerPlaying = false;
+function renderTrailerScene(idx) {
+  const safeIdx = ((idx % TRAILER_SCENES.length) + TRAILER_SCENES.length) % TRAILER_SCENES.length;
+  currentTrailerIdx = safeIdx; const s = TRAILER_SCENES[safeIdx];
+  document.getElementById('trailer-timecode').textContent = s.timecode;
+  document.getElementById('trailer-scene-tag').textContent = s.tag;
+  document.getElementById('trailer-scene-title').textContent = s.title;
+  document.getElementById('trailer-scene-text').textContent = s.text;
+  document.getElementById('trailer-quote').textContent = s.quote;
+  document.getElementById('trailer-visual').innerHTML = s.svg;
+  document.getElementById('trailer-progress-fill').style.width = `${((safeIdx + 1) / TRAILER_SCENES.length) * 100}%`;
+  document.querySelectorAll('.scene-tab').forEach((t, i) => { t.classList.toggle('is-active', i === safeIdx); t.setAttribute('aria-selected', i === safeIdx ? 'true' : 'false'); });
+}
+function selectTrailerScene(i) { renderTrailerScene(i); if (isTrailerPlaying) { stopTrailerTimer(); startTrailerTimer(); } }
+function stepTrailerScene(d) { selectTrailerScene(currentTrailerIdx + d); }
+function startTrailerTimer() { stopTrailerTimer(); trailerTimer = setInterval(() => renderTrailerScene(currentTrailerIdx + 1), 6000); }
+function stopTrailerTimer() { if (trailerTimer !== null) { clearInterval(trailerTimer); trailerTimer = null; } }
+function toggleTrailerPlay() {
+  isTrailerPlaying = !isTrailerPlaying;
+  document.getElementById('trailer-play-label').textContent = isTrailerPlaying ? '一時停止' : '自動再生';
+  if (isTrailerPlaying) startTrailerTimer(); else stopTrailerTimer();
+}
+function jumpToTrailer() { document.getElementById('trailer').scrollIntoView({ behavior: 'smooth' }); if (!isTrailerPlaying) toggleTrailerPlay(); }
+function selectWheelNode(key) {
+  const d = WHEEL_DATA[key]; if (!d) return;
+  document.getElementById('wheel-detail-kicker').textContent = d.kicker;
+  document.getElementById('wheel-detail-title').textContent = d.title;
+  document.getElementById('wheel-detail-desc').textContent = d.desc;
+  document.getElementById('wheel-detail-list').innerHTML = d.items.map(x => `<li><span>${x.label}</span>${x.text}</li>`).join('');
+  ['class', 'lens', 'lesson'].forEach(k => document.getElementById(`wheel-btn-${k}`).classList.toggle('is-active', k === key));
+  document.getElementById('svg-ring-class').setAttribute('stroke', key === 'class' ? 'var(--tertiary)' : 'var(--outline)');
+  document.getElementById('svg-ring-lesson').setAttribute('stroke', key === 'lesson' ? 'var(--tertiary)' : 'var(--outline)');
+  document.getElementById('svg-node-lens').setAttribute('stroke', key === 'lens' ? 'var(--tertiary)' : 'var(--outline)');
+}
+function selectScriptScene(i) {
+  const s = SCRIPT_SCENES[i]; if (!s) return;
+  document.getElementById('script-scene-heading').textContent = s.heading;
+  document.getElementById('script-note-text').textContent = s.note;
+  document.getElementById('script-lines').innerHTML = s.lines.map(l => `<div class="dialogue-line"><p class="dialogue-speaker">${l.speaker}</p><p class="dialogue-text">${l.text}</p></div>`).join('');
+  document.querySelectorAll('.script-tab').forEach((t, idx) => t.classList.toggle('is-active', idx === i));
+}
+function selectCycleStep(i) {
+  const s = CYCLE_STEPS[i]; if (!s) return;
+  document.getElementById('cycle-detail-kicker').textContent = s.kicker;
+  document.getElementById('cycle-detail-title').textContent = s.title;
+  document.getElementById('cycle-detail-text').textContent = s.text;
+  document.getElementById('cycle-smallstep-text').textContent = s.smallstep;
+  document.querySelectorAll('.cycle-step-btn').forEach((b, idx) => b.classList.toggle('is-active', idx === i));
+}
+function selectTimelineStep(i) {
+  const t = TIMELINE_STEPS[i]; if (!t) return;
+  document.getElementById('tl-month').textContent = t.month;
+  document.getElementById('tl-heading').textContent = t.heading;
+  document.getElementById('tl-desc').textContent = t.desc;
+  document.getElementById('tl-check').textContent = t.check;
+  document.querySelectorAll('.timeline-btn').forEach((b, idx) => b.classList.toggle('is-active', idx === i));
+  document.querySelectorAll('.tl-marker').forEach((m, idx) => { m.setAttribute('stroke', idx === i ? 'var(--on-surface)' : 'var(--outline)'); m.setAttribute('stroke-width', idx === i ? '2' : '1'); });
+}
+function selectGuideRole(i) {
+  const r = GUIDE_ROLES[i]; if (!r) return;
+  document.getElementById('guide-kicker').textContent = r.kicker;
+  document.getElementById('guide-title').textContent = r.title;
+  document.getElementById('guide-text').textContent = r.text;
+  document.getElementById('guide-promise').textContent = r.promise;
+  document.getElementById('guide-bring').textContent = r.bring;
+  document.getElementById('guide-action').textContent = r.action;
+  document.getElementById('guide-rule').textContent = r.rule;
+  document.querySelectorAll('.role-btn').forEach((b, idx) => b.classList.toggle('is-active', idx === i));
+}
+document.addEventListener('DOMContentLoaded', () => {
+  if (window.lucide && typeof window.lucide.createIcons === 'function') window.lucide.createIcons({ attrs: { 'stroke-width': 1.25 } });
+  renderTrailerScene(0);
+  document.querySelectorAll('.tl-marker').forEach((m, i) => { m.style.cursor = 'pointer'; m.addEventListener('click', () => selectTimelineStep(i)); });
+  if ('IntersectionObserver' in window) {
+    const obs = new IntersectionObserver((es, o) => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('is-visible'); o.unobserve(e.target); } }), { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+  } else document.querySelectorAll('.reveal').forEach(el => el.classList.add('is-visible'));
+});
+</script>
+</body>
+</html>
